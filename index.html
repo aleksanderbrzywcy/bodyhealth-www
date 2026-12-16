@@ -279,7 +279,7 @@ footer{border-top:1px solid var(--line)}
       <label class="fld">Imię<input name="imie" type="text" autocomplete="given-name" required></label>
       <label class="fld">Telefon<input name="telefon" type="tel" autocomplete="tel" inputmode="tel" required placeholder="np. 600 100 200"></label>
       <label class="fld">Studio<select name="studio" required><option value="" disabled selected>Wybierz studio</option><option value="ostrow">Ostrów Wielkopolski</option><option value="radomsko">Radomsko</option></select></label>
-      <label class="chk"><input type="checkbox" name="zgoda" required>Zgadzam się na kontakt telefoniczny w sprawie konsultacji.</label>
+      <label class="chk"><input type="checkbox" name="zgoda" required>Zgadzam się na kontakt telefoniczny i SMS w sprawie konsultacji.</label>
       <input class="hp" type="text" name="firma" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="err" id="err" role="alert"></p>
       <button class="btn" type="submit" id="send">Chcę zacząć</button>
@@ -335,7 +335,7 @@ footer{border-top:1px solid var(--line)}
     if(!(d.get("imie")||"").trim())return showErr("Podaj imię.");
     if(tel.replace(/^\+?48/,"").length<9)return showErr("Podaj poprawny numer telefonu.");
     if(!d.get("studio"))return showErr("Wybierz studio.");
-    if(!d.get("zgoda"))return showErr("Zaznacz zgodę na kontakt telefoniczny.");
+    if(!d.get("zgoda"))return showErr("Zaznacz zgodę na kontakt telefoniczny i SMS.");
     var payload={po_co:d.get("cel"),imie:d.get("imie").trim(),telefon:tel,miasto:d.get("studio"),zrodlo:"Strona",zgoda_kontakt:true,firma:"",czas_ms:Date.now()-T0,wersja_zgod:"2026-12",strona:location.href,utm:utm};
     try{sessionStorage.setItem("bh_imie",payload.imie);sessionStorage.setItem("bh_lead_studio",payload.miasto)}catch(e){}
     btn.disabled=true;btn.textContent="Wysyłam…";
