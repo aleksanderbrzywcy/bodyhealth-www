@@ -3,7 +3,7 @@
 var BH = {
   WEBHOOK_URL: "https://hook.eu1.make.com/gjw13o2flq9phkx8srr9zjjced1fvqtq", // Make 8604503: formularz www -> LEAD SHEET BH
   GA4_ID: "G-B1BERKNNWB",          // GA4: usługa bodyhealthstudio.pl
-  META_PIXEL_ID: "1804964307178005"  // Pixel Meta: zbiór danych „BodyHealth - Studio Treningu Personalnego” (portfolio BH)
+  META_PIXEL_ID: "3587134374760233"  // Pixel Meta BH: portfolio „Body Health” 1829809597670743, konto rekl. BH Ostrów; twórca Gabriel (04.2026)
 };
 (function(){
   window.dataLayer = window.dataLayer || [];
